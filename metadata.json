@@ -1,0 +1,8 @@
+{
+  "name": "WORKSHEET PART 5",
+  "description": "Interactive English Part 5 spelling worksheet practice with 8 targeted questions, image link support, syllable breakdown, and mistake review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
